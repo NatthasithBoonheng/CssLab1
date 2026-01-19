@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Conversions</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section id="home">
+        <header>Unit Conversions</header>
+        <nav class="topdiv">
+            <a href="#temperature"><button class="topmenu">temperature</button></a>
+            <a href="#weight"><button class="topmenu">weight</button></a>
+            <a href="#distance"><button class="topmenu">distance</button></a>
+        </nav>
+        
+        <div>
+            <section id="temperature" class="b temperature">
+                <div id="tmp"><figure><img src="termo.png" alt="" width="200px">
+                    <figcaption>
+                        Celsius to Fahrenheit Conversion
+                    </figcaption></figure></div>
+                <article>
+                    <fieldset>
+                        <legend>Temperature</legend>
+                        <label for="">Celsius</label>
+                        <br>
+                        <input type="number" id="celsius">
+                        <br>
+                        <button onclick="temperature()" >Convert</button>
+                        <br>
+                        <input type="number" id="fahrenheit">
+                        <br>
+                        <label for="">Fahrenheit</label>    
+                    </fieldset>
+                </article>
+                <aside>To convert celsuis to fahrenheit yourself, use this formula replacing the 'C' with your temperature in celsuis: (C x 9/5) + 32</aside>
+            </section>
+
+            <section id="weight" class="b weight">
+                <div id="wgt"><figure><img src="weight.png" alt="" width="200px">
+                    <figcaption>
+                        Kilograms to Pounds Conversion
+                    </figcaption></figure></div>
+                <article>
+                    <fieldset>
+                        <legend>Weight</legend>
+                        <label for="">Kilograms</label>
+                        <br>
+                        <input type="number" id="kilo">
+                        <br>
+                        <button onclick="weight()">Convert</button>
+                        <br>  
+                        <input type="number" id="pounds">
+                        <br>
+                        <label for="">Pounds</label>    
+                    </fieldset>
+                </article>
+                <aside>To convert kilograms to pounds yourself, use this
+formula replacing the 'kg' with your weight in
+kilograms: kg x 2.205</aside>
+            </section>
+
+            <section id="distance" class="b distance">
+                <div id="dst"><figure><img src="speedo.webp" alt="" width="200px">
+                    <figcaption>
+                        Kilometer to Mile Conversion
+                    </figcaption></figure></div>
+                <article>
+                    <fieldset>
+                        <legend>Distance</legend>
+                        <label for="">Kilometers</label>
+                        <br>
+                        <input type="number" id="km">
+                        <br>
+                        <button onclick="distance()">Convert</button>
+                        <br>
+                        <input type="number" id="miles">
+                        <br>
+                        <label for="">Miles</label>    
+                    </fieldset>
+                </article>
+                <aside>To convert kilometers to miles yourself, use this
+formula replacing the 'km' with your distance in
+kilmeters: km : 1.609</aside>
+            </section>
+        </div>
+    </section>
+    <div id="go-home" class="iconbutton">
+        <i class="fa fa-home"></i>
+    </div>
+    <footer>Learn more about HTML/CSS/JS as a part of INT250 CSS Framework</footer>
+    <script src="./script.js"></script>
+</body>
+</html>
